@@ -1,0 +1,106 @@
+﻿internal_id;ref_id;name;description;observation;reference_control_name;reference_control_ref_id;category;csf_function;folder;status;start_date;eta;expiry_date;priority;effort;impact;cost_currency;cost_build_fixed;cost_build_people_days;cost_run_fixed;cost_run_people_days;cost_amortization_period;owner;labels;evidences;evidence_attachments
+17eeb1d6-76df-4e79-91c2-785a50ca0f04;M1;M1 : Clauses de sécurité et de notification d'incident dans les contrats prestataires;Annex A 2022 : 5.19, 5.20, 5.21, 5.24. Mesure prévue (non déployée). Vise tous les chemins d'attaque passés par un fournisseur. Les contrats imposent aussi aux prestataires de déclarer leurs sous-traitants et de prévenir Mamori en cas d'incident.;"**Fonction CSF 2.0 :** Gouverner (GV.SC-05, exigences de sécurité intégrées aux contrats des fournisseurs).
+
+**Actifs :** les 4 biens supports opérés par un prestataire (hébergement, logiciel SaaS, numérisation, opérateur de tiers payant).
+
+**Impact : 4 sur 5 (Haut).** La mesure couvre plusieurs scénarios dont des scénarios de niveau Élevé (R.01, R.04, R.07), mais elle agit par le contrat et n'empêche pas l'attaque elle-même. Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;to_do;;2027-03-31;;1;Medium;High;€;0;0;0;0;1;rssi@mamori.example;;;
+a3091db7-a90d-4bf8-a2b5-78d832255999;M2;M2 : Évaluation de sécurité du prestataire avant contrat puis chaque année;Annex A 2022 : 5.19, 5.21, 5.22, 5.23. Mesure prévue (non déployée). Questionnaire et preuves avant la signature, puis revue annuelle. Elle couvre aussi l'hébergeur cloud et la chaîne des sous-traitants.;"**Fonction CSF 2.0 :** Gouverner (GV.SC-06, vérifications avant contrat ; GV.SC-07, suivi des risques liés aux fournisseurs).
+
+**Actifs :** les 4 biens supports opérés par un prestataire (hébergement, logiciel SaaS, numérisation, opérateur de tiers payant).
+
+**Impact : 3 sur 5 (Moyen).** L'évaluation du prestataire permet de repérer un fournisseur fragile avant ou pendant le contrat (R.01, R.02, R.04, R.05, R.07), mais elle ne bloque pas elle-même une attaque. Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;to_do;;2027-06-30;;2;Medium;Medium;€;0;0;0;0;1;rssi@mamori.example;;;
+21ff660c-4b31-4fdc-bab9-2b3698475a94;M3;M3 : Authentification forte obligatoire sur tous les accès aux données Mamori;Annex A 2022 : 5.17, 8.5. Mesure prévue (non déployée). Exigée des prestataires et des professionnels de santé pour tout accès aux dossiers adhérents.;"**Fonction CSF 2.0 :** Protéger (PR.AA-03, les utilisateurs, services et matériels sont authentifiés).
+
+**Actifs :** les 5 biens supports (postes internes, hébergement, logiciel SaaS, numérisation, opérateur de tiers payant) : la mesure s'applique à tous les accès aux données Mamori.
+
+**Impact : 5 sur 5 (Très haut).** C'est la mesure qui couvre le plus de chemins d'attaque par compte compromis (R.01, R.03, R.04, R.05, R.06, R.07). Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;to_do;;2027-03-31;;1;Medium;Very High;€;0;0;0;0;1;dsi@mamori.example;;;
+d030605f-42bd-4d11-a607-53a06b0df236;M4;M4 : Droits d'accès minimaux et revue régulière des comptes prestataires;Annex A 2022 : 5.15, 5.18. Mesure prévue (non déployée). Accès limité au strict nécessaire, comptes inutilisés supprimés, revue périodique.;"**Fonction CSF 2.0 :** Protéger (PR.AA-05, les droits d'accès sont définis, gérés, appliqués et revus selon le moindre privilège).
+
+**Actifs :** les 4 biens supports opérés par un prestataire, dont les comptes prestataires sont visés.
+
+**Impact : 3 sur 5 (Moyen).** Limiter et revoir les droits réduit les dommages d'un compte compromis (R.01, R.03, R.06, R.07), mais ne l'empêche pas : l'authentification forte (M3) agit en amont. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;to_do;;2027-06-30;;2;Small;Medium;€;0;0;0;0;1;dsi@mamori.example;;;
+6189fcb9-e841-412e-8256-2fe3de4368e1;M5;M5 : Journalisation et alerte sur les extractions en masse de données adhérents;Annex A 2022 : 8.15, 8.16. Mesure prévue (non déployée). Traces des accès et alerte sur les volumes anormaux de consultation ou d'export.;"**Fonction CSF 2.0 :** Détecter (DE.CM-06, activité des prestataires de services externes surveillée ; DE.CM-09, matériels, logiciels et données surveillés).
+
+**Actifs :** la donnée protégée (données de santé et numéro de Sécurité sociale) et les 2 biens supports où elle est stockée et traitée (hébergement cloud, logiciel SaaS).
+
+**Impact : 4 sur 5 (Haut).** Sans alerte, une extraction en masse (R.01, R.03, R.05) peut durer longtemps avant d'être vue ; la mesure comble le manque de détection constaté alors que les journaux sont déjà conservés (E10). Jugement de l'auteur.";;;technical;detect;Mutuelle Mamori;to_do;;2027-06-30;;2;Large;High;€;0;0;0;0;1;dsi@mamori.example;;;
+06f49bd0-ff57-4e6a-8275-ba6c29b208ca;M6;M6 : Double validation de tout changement de coordonnées bancaires;Annex A 2022 : 5.3. Mesure prévue (non déployée). Un second agent de Mamori vérifie par un contre-appel toute modification d'IBAN demandée via un prestataire.;"**Fonction CSF 2.0 :** Protéger (PR.AA-05, les autorisations sont définies et appliquées : ici, un changement de coordonnées bancaires n'est autorisé qu'après une seconde validation).
+
+**Actifs :** le processus protégé (encaissement des cotisations et coordonnées bancaires) et le logiciel de gestion où le changement est saisi.
+
+**Impact : 4 sur 5 (Haut).** Une seule validation suffit aujourd'hui à détourner des fonds (R.07) et à modifier des coordonnées bancaires pour détourner des remboursements (R.06) ; la double validation est un contrôle simple et efficace contre ces deux scénarios, mais elle ne couvre pas les autres. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;to_do;;2027-03-31;;1;Small;High;€;0;0;0;0;1;direction@mamori.example;;;
+ded7554c-045c-4d77-b83d-dcfbb47485d6;M7;M7 : Validation des mises à jour de l'éditeur avant déploiement;Annex A 2022 : 8.32, 5.21. Mesure prévue (non déployée). Toute mise à jour ou maintenance à distance de l'éditeur est annoncée, testée puis validée avant mise en production.;"**Fonction CSF 2.0 :** Protéger (catégorie PR.PS, sécurité des plateformes ; PR.PS-02, les logiciels sont maintenus, remplacés ou retirés selon le risque).
+
+**Actifs :** le logiciel de gestion des adhérents (SaaS de l'éditeur), seul bien support concerné par les mises à jour de l'éditeur.
+
+**Impact : 2 sur 5 (Faible).** La mesure ne vise qu'un scénario (R.02, compromission d'une mise à jour de l'éditeur) et ne fait que retarder et contrôler le déploiement : le code reste produit par le fournisseur. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;to_do;;2027-09-30;;3;Small;Low;€;0;0;0;0;1;dsi@mamori.example;;;
+e26be94f-a2da-450c-9dde-54d88da6c4d9;M8;M8 : Sauvegardes testées et plan de repli du tiers payant;Annex A 2022 : 8.13, 5.30. Mesure prévue (non déployée). Sauvegardes hors ligne dont la restauration est testée, et procédure de repli pour continuer le tiers payant si l'opérateur ou l'hébergeur est indisponible.;"**Fonction CSF 2.0 :** Rétablir (RC.RP-01, le plan de reprise est exécuté ; PR.DS-11 pour les sauvegardes créées, protégées et testées).
+
+**Actifs :** les processus qui doivent continuer (remboursement et tiers payant, obligations réglementaires et continuité) et les 2 biens supports dont l'arrêt les bloque (hébergement cloud, opérateur de tiers payant).
+
+**Impact : 4 sur 5 (Haut).** C'est la seule mesure qui réduit la gravité d'un arrêt prolongé du tiers payant ou d'un ransomware (R.04, R.05), là où les autres mesures réduisent surtout la vraisemblance. Jugement de l'auteur.";;;technical;recover;Mutuelle Mamori;to_do;;2027-06-30;;2;Large;High;€;0;0;0;0;1;dsi@mamori.example;;;
+27fb9d17-252a-4f79-afc2-87720856a0db;E1;E1 : Accès aux applications accordé par profil métier (audit A.5.15);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.5.15) : les accès aux applications sont accordés par profil métier, selon le besoin de chaque service.;"**Fonction CSF 2.0 :** Protéger (PR.AA-05, les droits d'accès sont définis et appliqués).
+
+**Actifs :** les comptes et postes du service remboursements et le logiciel de gestion des adhérents, où les profils métier sont appliqués.
+
+**Impact : 3 sur 5 (Moyen).** Le principe est en place et limite déjà les accès inutiles, mais l'observation d'audit parle des accès par service, sans viser expressément les comptes des prestataires (voir M4). Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;active;;;;;;Medium;€;0;0;0;0;1;dsi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+6512bd8d-3aa2-4c6a-bf9f-5178811535a9;E2;E2 : Revue annuelle des droits d'accès (audit A.5.18);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.5.18) : les droits d'accès sont revus une fois par an, sans suivi systématique des départs et des changements de poste.;"**Fonction CSF 2.0 :** Protéger (PR.AA-05, les droits d'accès sont définis, gérés et revus).
+
+**Actifs :** les comptes et postes du service remboursements et le logiciel de gestion des adhérents, dont les droits sont revus.
+
+**Impact : 2 sur 5 (Faible).** La revue n'a lieu qu'une fois par an : un droit excessif peut subsister jusqu'à douze mois avant d'être corrigé. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;dsi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+f7b2d425-9fa6-4bac-a12f-956f3da4957b;E3;E3 : Vérifications de sécurité à la signature du contrat prestataire (audit A.5.19);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.5.19) : des vérifications de sécurité sont faites à la signature du contrat avec un prestataire, mais sans suivi régulier ni exigences adaptées au niveau de risque de chaque prestataire.;"**Fonction CSF 2.0 :** Gouverner (GV.SC-06, la diligence est réalisée avant de signer avec un fournisseur).
+
+**Actifs :** les 4 biens supports opérés par un prestataire (hébergement, logiciel SaaS, numérisation, opérateur de tiers payant).
+
+**Impact : 2 sur 5 (Faible).** Le contrôle a lieu à la signature seulement : il ne dit rien de l'évolution du fournisseur ensuite, ce que vise M2 avec une évaluation annuelle. Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;rssi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+e5d4c9dc-4111-4255-a0d1-3565a6600e2f;E4;E4 : Clauses de sécurité générales dans les contrats prestataires (audit A.5.20);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.5.20) : les contrats contiennent des clauses de sécurité générales, mais pas d'obligation de prévenir la mutuelle en cas d'incident ni de droit d'audit.;"**Fonction CSF 2.0 :** Gouverner (GV.SC-05, les exigences de sécurité sont intégrées aux contrats avec les fournisseurs).
+
+**Actifs :** les 4 biens supports opérés par un prestataire (hébergement, logiciel SaaS, numérisation, opérateur de tiers payant).
+
+**Impact : 2 sur 5 (Faible).** Des clauses générales existent, mais sans obligation de prévenir Mamori en cas d'incident ni droit d'audit (voir M1). Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;rssi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+b4b7d814-194a-4b5d-ae70-86330a14ddae;E5;E5 : Chiffrement des données sensibles et des données hébergées dans le cloud (audit A.8.24, A.5.23);Mesure déjà en place chez Mamori, d'après les observations de l'audit ISO 27001 (exigences A.8.24 et A.5.23) : les données sensibles sont chiffrées au repos et pendant les transferts, et les données hébergées dans le cloud sont chiffrées. Le prestataire d'hébergement n'a en revanche pas été évalué par la mutuelle.;"**Fonction CSF 2.0 :** Protéger (PR.DS-01 et PR.DS-02, les données sont protégées au repos et en transit).
+
+**Actifs :** les données de santé et le numéro de Sécurité sociale, et les 2 biens supports qui les stockent et les transfèrent (hébergement cloud, logiciel SaaS).
+
+**Impact : 3 sur 5 (Moyen).** Le chiffrement protège une donnée volée ou interceptée, mais pas un accès obtenu avec un compte légitime ; l'audit note en outre que l'hébergeur n'a pas été évalué (voir M2). Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;active;;;;;;Medium;€;0;0;0;0;1;dsi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+43d963fa-4fed-496a-98e4-11a30b1ad7a3;E6;E6 : Procédure interne de gestion des incidents et canal de signalement (audit A.5.24, A.5.26, A.6.8);Mesure déjà en place chez Mamori, d'après les observations de l'audit ISO 27001 (exigences A.5.24, A.5.26 et A.6.8) : une procédure de gestion des incidents existe en interne et les rôles sont définis, un canal interne permet de signaler un événement de sécurité et le personnel le connaît. Limites : rien n'est prévu pour un incident survenant chez un prestataire, les exercices sont rares et la coordination avec les prestataires n'est pas testée.;"**Fonction CSF 2.0 :** Répondre (catégorie RS.MA, gestion des incidents ; RS.MA-01 prévoit en outre d'exécuter le plan avec les tiers concernés, ce que l'audit ne constate pas ici).
+
+**Actifs :** le processus « Respecter les obligations réglementaires et assurer la continuité », dont relèvent la gestion et la notification des incidents.
+
+**Impact : 3 sur 5 (Moyen).** La procédure interne et le canal de signalement sont en place, mais rien n'est prévu pour un incident survenant chez un prestataire, les exercices sont rares et la coordination avec les prestataires n'est pas testée (voir M1 et M8). Jugement de l'auteur.";;;procedure;respond;Mutuelle Mamori;active;;;;;;Medium;€;0;0;0;0;1;rssi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+17b418f0-3846-4fcc-a332-364fdc5a6fd8;E7;E7 : Sauvegardes régulières avec restauration testée (audit A.8.13);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.8.13) : les sauvegardes sont régulières et leur restauration est testée.;"**Fonction CSF 2.0 :** Protéger (PR.DS-11, les sauvegardes sont créées, protégées, maintenues et testées).
+
+**Actifs :** le processus « Respecter les obligations réglementaires et assurer la continuité », que les sauvegardes permettent de relancer après une perte de données.
+
+**Impact : 4 sur 5 (Haut).** Des sauvegardes régulières dont la restauration est testée sont le meilleur filet contre un ransomware (R.04). L'audit ne précise pas si elles couvrent les données hébergées chez les prestataires ; c'est un point à confirmer (voir M8). Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;active;;;;;;High;€;0;0;0;0;1;dsi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+f2213ffa-4903-4822-ad7b-be887a05aa7c;E8;E8 : Plan de continuité d'activité existant (audit A.5.30);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.5.30) : un plan de continuité existe, mais le scénario d'un arrêt du tiers payant n'a jamais été testé.;"**Fonction CSF 2.0 :** Rétablir (RC.RP-01, le plan de reprise est exécuté pendant ou après un incident).
+
+**Actifs :** les processus que le plan de continuité doit maintenir (remboursement et tiers payant, obligations réglementaires et continuité).
+
+**Impact : 3 sur 5 (Moyen).** Un plan de continuité existe, mais le scénario d'un arrêt du tiers payant n'a jamais été testé : son efficacité sur le risque principal de l'étude n'est pas démontrée (voir M8). Jugement de l'auteur.";;;procedure;recover;Mutuelle Mamori;active;;;;;;Medium;€;0;0;0;0;1;direction@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+4fa62a8f-b188-464a-b30d-22b09c8782b4;E9;E9 : Double authentification exigée pour les administrateurs (audit A.8.5);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.8.5) : la double authentification est exigée pour les administrateurs, mais pas encore pour tous les utilisateurs.;"**Fonction CSF 2.0 :** Protéger (PR.AA-03, les utilisateurs, services et matériels sont authentifiés).
+
+**Actifs :** les comptes et postes du service remboursements et le logiciel de gestion des adhérents, où les administrateurs se connectent.
+
+**Impact : 3 sur 5 (Moyen).** La double authentification protège les comptes à privilèges, mais pas encore ceux de tous les utilisateurs : M3 étend l'exigence à tous les accès aux données Mamori. Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;active;;;;;;Medium;€;0;0;0;0;1;dsi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+f290602d-96fe-4c9a-8f28-88068262cb6f;E10;E10 : Conservation des journaux d'activité (audit A.8.15);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.8.15) : les journaux d'activité sont conservés, mais peu exploités pour détecter les anomalies.;"**Fonction CSF 2.0 :** Protéger (PR.PS-04, les journaux sont générés et mis à disposition de la surveillance continue). La surveillance elle-même relève de la fonction Détecter et est traitée par M5.
+
+**Actifs :** les comptes et postes du service remboursements et le logiciel de gestion des adhérents, dont l'activité est journalisée.
+
+**Impact : 2 sur 5 (Faible).** Les journaux sont conservés mais peu exploités pour repérer des anomalies : ils servent surtout à enquêter après coup, pas à arrêter une attaque en cours. Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;dsi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+c9125244-06eb-423b-a21a-bc66b1626e95;E11;E11 : Formation annuelle de sensibilisation du personnel (audit A.6.3);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.6.3) : une formation de sensibilisation est organisée chaque année, sans test pour vérifier ce que les équipes ont retenu.;"**Fonction CSF 2.0 :** Protéger (PR.AT-01, le personnel est sensibilisé et formé pour accomplir ses tâches avec le niveau de sécurité voulu).
+
+**Actifs :** les comptes et postes du service remboursements, c'est-à-dire le personnel interne visé par les mails d'hameçonnage.
+
+**Impact : 2 sur 5 (Faible).** La formation a lieu chaque année mais sans test pour vérifier ce que les équipes ont retenu : son effet réel sur le comportement n'est pas mesuré. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;rssi@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+58163aa5-899d-4934-a442-c842a5ddf934;E12;E12 : Délégué à la protection des données et registre des traitements (audit A.5.34);Mesure déjà en place chez Mamori, d'après l'observation de l'audit ISO 27001 (exigence A.5.34) : un délégué à la protection des données est en place, avec un registre des traitements tenu à jour.;"**Fonction CSF 2.0 :** Gouverner (GV.OC-03, les exigences légales et réglementaires, dont la protection de la vie privée, sont comprises et gérées).
+
+**Actifs :** les données de santé et le numéro de Sécurité sociale (données personnelles couvertes par le registre) et le processus de conformité réglementaire.
+
+**Impact : 2 sur 5 (Faible).** Le délégué à la protection des données et le registre tenu à jour assurent la conformité de base, mais ne réduisent pas directement la vraisemblance d'une attaque. Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;dpo@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+a86ab6f1-7ed2-4dec-9215-5d9d41769e2d;M9;M9 : Procédure écrite de notification à la CNIL et à l'ACPR, testée chaque année;Annex A 2022 : 5.5, 5.24. Mesure prévue (non déployée). Procédure écrite qui dit qui prévient la CNIL (violation de données personnelles) et l'ACPR (incident majeur), dans quels délais et avec quel modèle de message, et qui prévient les prestataires et les adhérents concernés. Elle est testée par un exercice une fois par an.;"**Fonction CSF 2.0 :** Répondre (RS.CO-02, les parties prenantes internes et externes sont informées des incidents).
+
+**Actifs :** le processus « Respecter les obligations réglementaires et assurer la continuité », qui porte les délais de notification à la CNIL et à l'ACPR.
+
+**Impact : 3 sur 5 (Moyen).** La mesure ne réduit ni la probabilité ni la durée d'un arrêt : elle évite surtout une notification tardive ou incomplète, donc un manquement réglementaire (R.08). Jugement de l'auteur.";;;process;respond;Mutuelle Mamori;to_do;;2027-06-30;;2;Small;Medium;€;0;0;0;0;1;rssi@mamori.example;;;
