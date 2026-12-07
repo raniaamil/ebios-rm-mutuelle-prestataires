@@ -1,6 +1,6 @@
 # Notes sur l'outil et les exports
 
-Version 1.0 · novembre 2026
+Version 1.0 · décembre 2026
 
 Ce document décrit les particularités de l'outil et des exports. L'étude a été réalisée avec CISO Assistant Community v4.3.3, installé en local avec Docker.
 

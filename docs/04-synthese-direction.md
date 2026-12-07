@@ -1,6 +1,6 @@
 # Synthèse pour la Direction : risques liés aux prestataires
 
-Version 1.0 · novembre 2026
+Version 1.0 · décembre 2026
 
 Auteure : Rania
 

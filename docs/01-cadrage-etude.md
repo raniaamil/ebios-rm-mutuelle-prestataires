@@ -1,6 +1,6 @@
 # Cadrage de l'étude et ateliers 1 à 4
 
-Version 1.0 · novembre 2026
+Version 1.0 · décembre 2026
 
 Ce document résume le cadrage de l'étude EBIOS RM et les résultats des ateliers 1 à 4. L'atelier 5 (traitement du risque) est détaillé dans le registre des risques et le plan de traitement.
 

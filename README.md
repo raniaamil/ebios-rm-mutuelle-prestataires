@@ -2,7 +2,7 @@
 
 Étude de risques numériques menée avec la méthode EBIOS Risk Manager, centrée sur les prestataires d'une mutuelle et en particulier l'opérateur de tiers payant.
 
-Version 1.0 · novembre 2026
+Version 1.0 · décembre 2026
 
 Auteure : Rania – [LinkedIn](https://www.linkedin.com/in/rania-amil/)
 
