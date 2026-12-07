@@ -17,7 +17,7 @@ L'étude couvre la gestion des adhérents, les remboursements et le tiers payant
 - Méthode : EBIOS Risk Manager, conduite dans l'outil CISO Assistant. Analyse de risque : « Mamori : risques prestataires et tiers payant (état initial) », version 1.0.
 - Matrice 4 x 4 : gravité (Mineur, Significatif, Important, Critique) croisée avec la vraisemblance (Peu vraisemblable, Vraisemblable, Très vraisemblable, Certain).
 - Niveaux de risque : Faible (acceptable en l'état), Moyen (tolérable sous contrôle, avec suivi et actions d'amélioration), Élevé (inacceptable, réduction à court terme).
-- Seuil de tolérance : Moyen. Un scénario est tolérable si son niveau actuel est Faible ou Moyen. Tolérable veut dire que la direction peut accepter le niveau sans mesure supplémentaire. Un scénario tolérable peut quand même être traité : R.02, de gravité Critique, reçoit des mesures déjà prévues pour d'autres scénarios (M1, M2) et une mesure propre (M7).
+- Seuil de tolérance : Moyen. Un scénario est tolérable si son niveau actuel est Faible ou Moyen. Au niveau Moyen, la direction peut accepter le risque, sous réserve du suivi et des actions d'amélioration prévus.
 - Traitement retenu : Atténuer, pour les huit scénarios.
 
 ## Synthèse
@@ -28,7 +28,7 @@ L'étude couvre la gestion des adhérents, les remboursements et le tiers payant
 | R.02 | S1 : Vol et revente de données de santé - S1-2 : Mise à jour ou maintenance piégée via l'éditeur du logiciel de gestion | Moyen | Moyen | E1, E3, E4, E5, E6, E10 | M1, M2, M7 | Atténuer |
 | R.03 | S1 : Vol et revente de données de santé - S1-3 : Extraction en masse avec des comptes de professionnels de santé compromis | Élevé | Moyen | E1, E2, E5, E9, E10, E11 | M3, M4, M5 | Atténuer |
 | R.04 | S2 : Blocage du tiers payant contre rançon - S2-1 : Ransomware sur la plateforme de l'opérateur de tiers payant | Élevé | Faible | E3, E4, E6, E7, E8 | M1, M2, M3, M8 | Atténuer |
-| R.05 | S2 : Blocage du tiers payant contre rançon - S2-2 : Ransomware sur l'infrastructure de l'hébergeur | Moyen | Faible | E3, E4, E6, E7, E8 | M1, M2, M3, M5, M8 | Atténuer |
+| R.05 | S2 : Blocage du tiers payant contre rançon - S2-2 : Ransomware sur l'infrastructure de l'hébergeur | Moyen | Faible | E3, E4, E6, E7, E8 | M1, M2, M8 | Atténuer |
 | R.06 | S3 : Détournement de remboursements - S3-1 : Fausses demandes de remboursement via des comptes de professionnels de santé compromis | Moyen | Faible | E1, E2, E9, E10, E11 | M3, M4, M6 | Atténuer |
 | R.07 | S3 : Détournement de remboursements - S3-2 : Modification de coordonnées bancaires via le gestionnaire délégué | Élevé | Moyen | E1, E2, E6, E10, E11 | M1, M2, M3, M4, M6 | Atténuer |
 | R.08 | Notification tardive ou incomplète à la CNIL ou à l'ACPR après un incident chez un prestataire | Moyen | Faible | E3, E4, E6, E12 | M1, M9 | Atténuer |
@@ -105,7 +105,7 @@ Niveau résiduel : Moyen (gravité Critique, vraisemblance Peu vraisemblable).
 
 Traitement : Atténuer.
 
-Piste de l'auteure, non évaluée ni planifiée : si la Direction refuse que R.02 reste au niveau Moyen, la voie la plus directe est de réduire la gravité plutôt que la vraisemblance, par exemple en limitant les droits du logiciel de l'éditeur sur les données de Mamori ou en exigeant de l'éditeur des mises à jour signées.
+Piste de l'auteure, non évaluée ni planifiée : si la Direction refuse que R.02 reste au niveau Moyen, la voie la plus directe est de réduire la gravité plutôt que la vraisemblance. Pour réduire la gravité, étudier une limitation des données auxquelles le logiciel de l'éditeur peut accéder.
 
 ### R.03 – S1 : Vol et revente de données de santé - S1-3 : Extraction en masse avec des comptes de professionnels de santé compromis
 
@@ -177,7 +177,7 @@ Justification (texte de l'analyse de risque dans l'outil) :
 
 **Gravité : importante.** Un arrêt de plusieurs jours oblige les adhérents à avancer les frais et laisse les professionnels de santé impayés. Le second événement redouté (dossiers inaccessibles ou corrompus) est jugé significatif ; on retient le plus grave.
 
-**Après les mesures prévues (M1, M2, M3 et M8) : vraisemblable (2 sur 4), gravité significative.** L'évaluation de l'opérateur (M2), les clauses de notification (M1) et l'authentification forte (M3) réduisent la probabilité. Les sauvegardes testées et le plan de repli du tiers payant (M8) réduisent la durée de l'arrêt, donc la gravité. Niveau résiduel : faible. C'est un objectif, car les mesures sont encore « à faire ».
+**Après les mesures prévues (M1, M2, M3 et M8) : vraisemblable (2 sur 4), gravité significative.** L'évaluation de l'opérateur (M2) permet de repérer un opérateur fragile. L'authentification forte (M3), étendue aux accès concernés chez l'opérateur par les clauses contractuelles (M1), rend plus difficile la compromission d'un compte : la baisse de vraisemblance suppose que M3 protège effectivement l'accès utilisé chez l'opérateur. Les clauses de notification (M1) permettent à Mamori d'être alertée plus tôt. Les sauvegardes testées et le plan de repli du tiers payant (M8) réduisent la durée de l'arrêt, donc la gravité. Niveau résiduel : faible. C'est un objectif, car les mesures sont encore « à faire ».
 
 **Force des connaissances : moyenne.** Le niveau s'appuie sur des constats de l'audit ISO 27001, sans donnée d'incident propre à Mamori. Jugement de l'auteur.
 
@@ -206,11 +206,9 @@ Mesures additionnelles :
 
 - M1 : Clauses de sécurité et de notification d'incident dans les contrats prestataires
 - M2 : Évaluation de sécurité du prestataire avant contrat puis chaque année
-- M3 : Authentification forte obligatoire sur tous les accès aux données Mamori
-- M5 : Journalisation et alerte sur les extractions en masse de données adhérents
 - M8 : Sauvegardes testées et plan de repli du tiers payant
 
-Niveau résiduel : Faible (gravité Significatif, vraisemblance Peu vraisemblable).
+Niveau résiduel : Faible (gravité Significatif, vraisemblance Vraisemblable).
 
 Traitement : Atténuer.
 
@@ -220,7 +218,7 @@ Justification (texte de l'analyse de risque dans l'outil) :
 
 **Gravité : importante** (même événement redouté que R.04 : tiers payant à l'arrêt plusieurs jours).
 
-**Après les mesures prévues (M1, M2, M3, M5 et M8) : peu vraisemblable (1 sur 4), gravité significative.** L'évaluation de l'hébergeur (M2), les clauses de notification (M1), l'authentification forte (M3) et l'alerte sur les extractions en masse (M5) réduisent la probabilité. Les sauvegardes testées et le plan de repli du tiers payant (M8) réduisent la durée de l'arrêt, donc la gravité. Niveau résiduel : faible. C'est un objectif, car les mesures sont encore « à faire ».
+**Après les mesures prévues (M1, M2 et M8) : vraisemblable (2 sur 4), gravité significative.** Aucune des mesures prévues ne bloque l'attaque d'un service exposé de l'hébergeur : la vraisemblance reste donc inchangée. L'évaluation de l'hébergeur (M2) et les clauses de sécurité et de notification (M1) permettent de repérer une faiblesse et d'être prévenu plus tôt, mais n'empêchent pas l'attaque. Les sauvegardes testées et le plan de repli du tiers payant (M8) réduisent la durée de l'arrêt, donc la gravité. Niveau résiduel : faible, grâce à la baisse de la gravité. C'est un objectif, car les mesures sont encore « à faire ».
 
 **Force des connaissances : moyenne.** Le niveau s'appuie sur des constats de l'audit ISO 27001, sans donnée d'incident propre à Mamori. Jugement de l'auteur.
 

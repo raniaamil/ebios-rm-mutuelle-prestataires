@@ -19,7 +19,7 @@ Périmètre : gestion des adhérents, remboursements et tiers payant.
 
 Hors périmètre : placements financiers, fonctions support internes, réseau de soins propre.
 
-Contexte : l'étude s'inspire d'incidents rapportés publiquement en 2026, touchant des prestataires de tiers payant et des mutuelles. Les chiffres revendiqués par des attaquants ne sont pas présentés comme des faits.
+Contexte : l'étude s'inspire d'incidents rapportés publiquement touchant des prestataires de tiers payant et des mutuelles, notamment la cyberattaque subie en mai 2026 par l'opérateur de tiers payant Almerys (sources : [communication d'Alan](https://alan.com/fr-fr/blog/tout-alan/a/incident-securite-almerys) ; [analyse de Leto](https://www.leto.legal/news/almerys-fuite-donnees-tiers-payant-mutuelles-mai-2026)). Les conséquences retenues pour Mamori sont des hypothèses d'étude. Les chiffres revendiqués par des attaquants ne sont pas présentés comme des faits.
 
 Contrainte : l'étude est menée en mode Express. Pour chaque chemin d'attaque, seul le mode opératoire le plus vraisemblable est décrit et coté.
 
@@ -97,7 +97,7 @@ Sept couples source de risque / objectif visé ont été évalués ; trois sont 
 |---|---|---|---|---|
 | Crime organisé | Voler et revendre des données de santé et des numéros de Sécurité sociale d'adhérents | Fort | Important | Très pertinent |
 | Crime organisé | Bloquer le tiers payant et les dossiers adhérents pour obtenir une rançon | Significatif | Important | Assez pertinent |
-| Tiers opportuniste | Détourner des remboursements ou des prélèvements via des comptes compromis | Significatif | Limité | Partiellement pertinent |
+| Tiers opportuniste | Détourner des remboursements ou des prélèvements | Significatif | Limité | Partiellement pertinent |
 
 Dans l'outil, la source du troisième couple est classée dans la catégorie « Autre » ; son objectif visé précise qu'il s'agit d'un tiers opportuniste.
 

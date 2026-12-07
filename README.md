@@ -27,8 +27,8 @@ Plan de traitement : 9 mesures additionnelles (M1 à M9), réparties en 3 vagues
 - Priorité 1, échéance 31/03/2027 : M1, M3, M6.
 - Priorité 2, échéance 30/06/2027 : M2, M4, M5, M8, M9 ; priorité 3, échéance 30/09/2027 : M7.
 
-Audit ISO 27001:2022 de départ : 20 exigences évaluées sur 123, dont 5 conformes, 13 partiellement conformes et 2 non conformes.
-Les 103 autres exigences ne sont pas évaluées : elles sont hors de la sélection de départ.
+Audit ISO 27001:2022 de départ : le diagnostic initial porte sur 20 mesures de l'Annexe A de la norme ISO/IEC 27001:2022 : 5 conformes, 13 partiellement conformes et 2 non conformes.
+L'outil compte 123 entrées évaluables dans son référentiel (30 clauses du SMSI et 93 mesures de l'Annexe A) ; 103 ne sont pas évaluées (les 30 clauses et 73 mesures de l'Annexe A).
 
 ## Lire le dossier
 
@@ -75,6 +75,7 @@ The study was carried out in CISO Assistant, an open-source tool, in Express mod
 Eight risk scenarios were retained: four are High today and four are Medium.
 Once the nine additional measures M1 to M9 are in place, no scenario stays High: four are Medium and four are Low.
 The measures are planned in three waves: 31/03/2027, 30/06/2027 and 30/09/2027.
-The starting point is an ISO/IEC 27001:2022 audit of 20 requirements out of 123: 5 compliant, 13 partially compliant and 2 non-compliant.
+The starting point is an ISO/IEC 27001:2022 assessment of 20 Annex A controls: 5 compliant, 13 partially compliant and 2 non-compliant.
+The tool lists 123 assessable entries (30 ISMS clauses + 93 Annex A controls); 103 are not assessed (the 30 clauses and 73 Annex A controls).
 Risk levels are the author's judgements, the measures are not yet deployed, and their costs are not estimated.
 All documents are in French and published under CC BY 4.0.

@@ -13,11 +13,11 @@ Ordre : priorité P1, puis P2, puis P3, puis échéance. La colonne Actifs donne
 | ID | Intitulé | Catégorie | Fonction de sécurité | Exigences ISO 27001:2022 (Annexe A) | Responsable | Priorité | Échéance | Impact | Effort | Coût | Scénarios traités | Actifs |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | M1 | Clauses de sécurité et de notification d'incident dans les contrats prestataires | Processus | Gouverner | A.5.19 Sécurité de l'information dans les relations avec les fournisseurs<br>A.5.20 La sécurité de l'information dans les accords conclus avec les fournisseurs<br>A.5.21 Gestion de la sécurité de l'information dans la chaîne d'approvisionnement des technologies de l'information et de la communication (TIC)<br>A.5.24 Planification et préparation de la gestion des incidents de sécurité de l'information | RSSI | P1 | 31/03/2027 | Haut | Moyen | non chiffré | R.01, R.02, R.04, R.05, R.07, R.08 | 4 |
-| M3 | Authentification forte obligatoire sur tous les accès aux données Mamori | Technique | Protéger | A.5.17 Informations d'authentification<br>A.8.5 Authentification sécurisée | DSI | P1 | 31/03/2027 | Très haut | Moyen | non chiffré | R.01, R.03, R.04, R.05, R.06, R.07 | 5 |
+| M3 | Authentification forte obligatoire sur tous les accès aux données Mamori | Technique | Protéger | A.5.17 Informations d'authentification<br>A.8.5 Authentification sécurisée | DSI | P1 | 31/03/2027 | Très haut | Moyen | non chiffré | R.01, R.03, R.04, R.06, R.07 | 5 |
 | M6 | Double validation de tout changement de coordonnées bancaires | Processus | Protéger | A.5.3 Séparation des tâches | Direction | P1 | 31/03/2027 | Haut | Petit | non chiffré | R.06, R.07 | 2 |
 | M2 | Évaluation de sécurité du prestataire avant contrat puis chaque année | Processus | Gouverner | A.5.19 Sécurité de l'information dans les relations avec les fournisseurs<br>A.5.21 Gestion de la sécurité de l'information dans la chaîne d'approvisionnement des technologies de l'information et de la communication (TIC)<br>A.5.22 Surveillance, révision et gestion des changements des services fournisseurs<br>A.5.23 Sécurité de l'information dans l'utilisation de services en nuage | RSSI | P2 | 30/06/2027 | Moyen | Moyen | non chiffré | R.01, R.02, R.04, R.05, R.07 | 4 |
 | M4 | Droits d'accès minimaux et revue régulière des comptes prestataires | Processus | Protéger | A.5.15 Contrôle d'accès<br>A.5.18 Droits d'accès | DSI | P2 | 30/06/2027 | Moyen | Petit | non chiffré | R.01, R.03, R.06, R.07 | 4 |
-| M5 | Journalisation et alerte sur les extractions en masse de données adhérents | Technique | Détecter | A.8.15 Journalisation<br>A.8.16 Activités de surveillance | DSI | P2 | 30/06/2027 | Haut | Grand | non chiffré | R.01, R.03, R.05 | 3 |
+| M5 | Journalisation et alerte sur les extractions en masse de données adhérents | Technique | Détecter | A.8.15 Journalisation<br>A.8.16 Activités de surveillance | DSI | P2 | 30/06/2027 | Haut | Grand | non chiffré | R.01, R.03 | 3 |
 | M8 | Sauvegardes testées et plan de repli du tiers payant | Technique | Récupérer | A.8.13 Sauvegarde des informations<br>A.5.30 Préparation des TIC pour la continuité d'activité | DSI | P2 | 30/06/2027 | Haut | Grand | non chiffré | R.04, R.05 | 4 |
 | M9 | Procédure écrite de notification à la CNIL et à l'ACPR, testée chaque année | Processus | Répondre | A.5.5 Contact avec les autorités<br>A.5.24 Planification et préparation de la gestion des incidents de sécurité de l'information | RSSI | P2 | 30/06/2027 | Moyen | Petit | non chiffré | R.08 | 1 |
 | M7 | Validation des mises à jour de l'éditeur avant déploiement | Processus | Protéger | A.8.32 Gestion des changements<br>A.5.21 Gestion de la sécurité de l'information dans la chaîne d'approvisionnement des technologies de l'information et de la communication (TIC) | DSI | P3 | 30/09/2027 | Faible | Petit | non chiffré | R.02 | 1 |
@@ -85,16 +85,16 @@ Ces mesures proviennent de l'audit de conformité initial (socle ISO 27001).
 | R.02 | x | x |  |  |  |  | x |  |  |
 | R.03 |  |  | x | x | x |  |  |  |  |
 | R.04 | x | x | x |  |  |  |  | x |  |
-| R.05 | x | x | x |  | x |  |  | x |  |
+| R.05 | x | x |  |  |  |  |  | x |  |
 | R.06 |  |  | x | x |  | x |  |  |  |
 | R.07 | x | x | x | x |  | x |  |  |  |
 | R.08 | x |  |  |  |  |  |  |  | x |
-| Total | 6 | 5 | 6 | 4 | 3 | 2 | 1 | 2 | 1 |
+| Total | 6 | 5 | 5 | 4 | 2 | 2 | 1 | 2 | 1 |
 
 ## Règles de désignation des responsables
 
 - Le responsable d'une mesure est la fonction qui détient le levier opérationnel : le DSI pour les mesures techniques, les accès et les changements, le RSSI pour les exigences de sécurité envers les prestataires.
-- Le DPO est responsable de ce qui relève du RGPD.
+- Le DPO conseille Mamori et contrôle le respect du RGPD ; Mamori reste responsable de sa conformité.
 - La Direction est responsable des décisions d'arbitrage, par exemple la validation des changements de coordonnées bancaires (M6).
 
 ## Suivi des risques

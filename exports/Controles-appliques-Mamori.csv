@@ -13,7 +13,7 @@ a3091db7-a90d-4bf8-a2b5-78d832255999;M2;M2 : Évaluation de sécurité du presta
 
 **Actifs :** les 5 biens supports (postes internes, hébergement, logiciel SaaS, numérisation, opérateur de tiers payant) : la mesure s'applique à tous les accès aux données Mamori.
 
-**Impact : 5 sur 5 (Très haut).** C'est la mesure qui couvre le plus de chemins d'attaque par compte compromis (R.01, R.03, R.04, R.05, R.06, R.07). Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;to_do;;2027-03-31;;1;Medium;Very High;€;0;0;0;0;1;dsi@mamori.example;;;
+**Impact : 5 sur 5 (Très haut).** C'est la mesure qui couvre le plus de chemins d'attaque par compte compromis (R.01, R.03, R.04, R.06, R.07). Jugement de l'auteur.";;;technical;protect;Mutuelle Mamori;to_do;;2027-03-31;;1;Medium;Very High;€;0;0;0;0;1;dsi@mamori.example;;;
 d030605f-42bd-4d11-a607-53a06b0df236;M4;M4 : Droits d'accès minimaux et revue régulière des comptes prestataires;Annex A 2022 : 5.15, 5.18. Mesure prévue (non déployée). Accès limité au strict nécessaire, comptes inutilisés supprimés, revue périodique.;"**Fonction CSF 2.0 :** Protéger (PR.AA-05, les droits d'accès sont définis, gérés, appliqués et revus selon le moindre privilège).
 
 **Actifs :** les 4 biens supports opérés par un prestataire, dont les comptes prestataires sont visés.
@@ -23,12 +23,12 @@ d030605f-42bd-4d11-a607-53a06b0df236;M4;M4 : Droits d'accès minimaux et revue r
 
 **Actifs :** la donnée protégée (données de santé et numéro de Sécurité sociale) et les 2 biens supports où elle est stockée et traitée (hébergement cloud, logiciel SaaS).
 
-**Impact : 4 sur 5 (Haut).** Sans alerte, une extraction en masse (R.01, R.03, R.05) peut durer longtemps avant d'être vue ; la mesure comble le manque de détection constaté alors que les journaux sont déjà conservés (E10). Jugement de l'auteur.";;;technical;detect;Mutuelle Mamori;to_do;;2027-06-30;;2;Large;High;€;0;0;0;0;1;dsi@mamori.example;;;
+**Impact : 4 sur 5 (Haut).** Sans alerte, une extraction en masse (R.01, R.03) peut durer longtemps avant d'être vue ; la mesure comble le manque de détection constaté alors que les journaux sont déjà conservés (E10). Jugement de l'auteur.";;;technical;detect;Mutuelle Mamori;to_do;;2027-06-30;;2;Large;High;€;0;0;0;0;1;dsi@mamori.example;;;
 06f49bd0-ff57-4e6a-8275-ba6c29b208ca;M6;M6 : Double validation de tout changement de coordonnées bancaires;Annex A 2022 : 5.3. Mesure prévue (non déployée). Un second agent de Mamori vérifie par un contre-appel toute modification d'IBAN demandée via un prestataire.;"**Fonction CSF 2.0 :** Protéger (PR.AA-05, les autorisations sont définies et appliquées : ici, un changement de coordonnées bancaires n'est autorisé qu'après une seconde validation).
 
 **Actifs :** le processus protégé (encaissement des cotisations et coordonnées bancaires) et le logiciel de gestion où le changement est saisi.
 
-**Impact : 4 sur 5 (Haut).** Une seule validation suffit aujourd'hui à détourner des fonds (R.07) et à modifier des coordonnées bancaires pour détourner des remboursements (R.06) ; la double validation est un contrôle simple et efficace contre ces deux scénarios, mais elle ne couvre pas les autres. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;to_do;;2027-03-31;;1;Small;High;€;0;0;0;0;1;direction@mamori.example;;;
+**Impact : 4 sur 5 (Haut).** Une seule validation suffit aujourd'hui à détourner des fonds (R.07) et à modifier des coordonnées bancaires pour détourner des remboursements (R.06) ; la double validation est un contrôle simple et efficace contre R.07 ; pour R.06, elle ne joue que lorsque la fraude passe par un changement de coordonnées bancaires, et elle ne couvre pas les autres scénarios. Jugement de l'auteur.";;;process;protect;Mutuelle Mamori;to_do;;2027-03-31;;1;Small;High;€;0;0;0;0;1;direction@mamori.example;;;
 ded7554c-045c-4d77-b83d-dcfbb47485d6;M7;M7 : Validation des mises à jour de l'éditeur avant déploiement;Annex A 2022 : 8.32, 5.21. Mesure prévue (non déployée). Toute mise à jour ou maintenance à distance de l'éditeur est annoncée, testée puis validée avant mise en production.;"**Fonction CSF 2.0 :** Protéger (catégorie PR.PS, sécurité des plateformes ; PR.PS-02, les logiciels sont maintenus, remplacés ou retirés selon le risque).
 
 **Actifs :** le logiciel de gestion des adhérents (SaaS de l'éditeur), seul bien support concerné par les mises à jour de l'éditeur.
@@ -98,7 +98,7 @@ c9125244-06eb-423b-a21a-bc66b1626e95;E11;E11 : Formation annuelle de sensibilisa
 
 **Actifs :** les données de santé et le numéro de Sécurité sociale (données personnelles couvertes par le registre) et le processus de conformité réglementaire.
 
-**Impact : 2 sur 5 (Faible).** Le délégué à la protection des données et le registre tenu à jour assurent la conformité de base, mais ne réduisent pas directement la vraisemblance d'une attaque. Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;dpo@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
+**Impact : 2 sur 5 (Faible).** Le délégué à la protection des données et le registre tenu à jour établissent la présence d'un délégué et la tenue d'un registre, mais ne réduisent pas directement la vraisemblance d'une attaque. Jugement de l'auteur.";;;process;govern;Mutuelle Mamori;active;;;;;;Low;€;0;0;0;0;1;dpo@mamori.example;;Audit ISO 27001 : état initial (socle Mamori);
 a86ab6f1-7ed2-4dec-9215-5d9d41769e2d;M9;M9 : Procédure écrite de notification à la CNIL et à l'ACPR, testée chaque année;Annex A 2022 : 5.5, 5.24. Mesure prévue (non déployée). Procédure écrite qui dit qui prévient la CNIL (violation de données personnelles) et l'ACPR (incident majeur), dans quels délais et avec quel modèle de message, et qui prévient les prestataires et les adhérents concernés. Elle est testée par un exercice une fois par an.;"**Fonction CSF 2.0 :** Répondre (RS.CO-02, les parties prenantes internes et externes sont informées des incidents).
 
 **Actifs :** le processus « Respecter les obligations réglementaires et assurer la continuité », qui porte les délais de notification à la CNIL et à l'ACPR.

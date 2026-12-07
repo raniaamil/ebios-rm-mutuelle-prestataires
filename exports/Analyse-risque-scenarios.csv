@@ -60,13 +60,13 @@ R.05;Comptes et postes du service remboursements (interne),Hébergement cloud (p
 **Chemin d'attaque :** S2-2 : Ransomware sur l'infrastructure de l'hébergeur
 
 **Modes opératoires :**
-- Attaque d'un service exposé de l'hébergeur puis chiffrement [Vraisemblance : Vraisemblable] : Chaîne : A1 → A5 → A7 → A9. Niveau de vraisemblance retenu : 2 sur 4 (« Vraisemblable » dans l'outil), jugement de l'auteur sur l'état actuel, avant les mesures prévues.";E7 : Sauvegardes régulières avec restauration testée (audit A.8.13),E6 : Procédure interne de gestion des incidents et canal de signalement (audit A.5.24, A.5.26, A.6.8),E4 : Clauses de sécurité générales dans les contrats prestataires (audit A.5.20),E8 : Plan de continuité d'activité existant (audit A.5.30),E3 : Vérifications de sécurité à la signature du contrat prestataire (audit A.5.19);Important;Vraisemblable;Moyen;M1 : Clauses de sécurité et de notification d'incident dans les contrats prestataires,M3 : Authentification forte obligatoire sur tous les accès aux données Mamori,M5 : Journalisation et alerte sur les extractions en masse de données adhérents,M2 : Évaluation de sécurité du prestataire avant contrat puis chaque année,M8 : Sauvegardes testées et plan de repli du tiers payant;Significatif;Peu vraisemblable;Faible;mitigate;Moyen
+- Attaque d'un service exposé de l'hébergeur puis chiffrement [Vraisemblance : Vraisemblable] : Chaîne : A1 → A5 → A7 → A9. Niveau de vraisemblance retenu : 2 sur 4 (« Vraisemblable » dans l'outil), jugement de l'auteur sur l'état actuel, avant les mesures prévues.";E7 : Sauvegardes régulières avec restauration testée (audit A.8.13),E6 : Procédure interne de gestion des incidents et canal de signalement (audit A.5.24, A.5.26, A.6.8),E4 : Clauses de sécurité générales dans les contrats prestataires (audit A.5.20),E8 : Plan de continuité d'activité existant (audit A.5.30),E3 : Vérifications de sécurité à la signature du contrat prestataire (audit A.5.19);Important;Vraisemblable;Moyen;M1 : Clauses de sécurité et de notification d'incident dans les contrats prestataires,M2 : Évaluation de sécurité du prestataire avant contrat puis chaque année,M8 : Sauvegardes testées et plan de repli du tiers payant;Significatif;Vraisemblable;Faible;mitigate;Moyen
 R.06;Comptes et postes du service remboursements (interne),Hébergement cloud (prestataire),Numérisation du courrier et des pièces justificatives (prestataire),Logiciel de gestion des adhérents (éditeur, SaaS),Opérateur de tiers payant (prestataire) et portail de prise en charge,Encaisser les cotisations et gérer les coordonnées bancaires,Rembourser les soins et assurer le tiers payant;Utilisation abusive de moyens d'accès légitimes au système d'information,Lucratif : détournement ou extorsion d'argent (ransomware), modification de données, usurpation d'identité,Mails d'hameçonnage (phishing) ou de harponnage (spearphishing),Reconnaissance externe de la cible;S3 : Détournement de remboursements - S3-1 : Fausses demandes de remboursement via des comptes de professionnels de santé compromis;"**Événements redoutés :**
 - Remboursements faussés ou détournés [Gravité : Important] : Des remboursements sont calculés ou versés de façon erronée ou frauduleuse (mauvais bénéficiaire, montants modifiés) à cause de données altérées chez un prestataire.
 - Coordonnées bancaires ou prélèvements détournés [Gravité : Important] : Des coordonnées bancaires d'adhérents sont modifiées ou des prélèvements de cotisations sont détournés via un prestataire ou un compte compromis.
 
 **Origine du risque :** Autre
-**Objectif visé :** Tiers opportuniste : détourner des remboursements ou des prélèvements via des comptes compromis
+**Objectif visé :** Tiers opportuniste : détourner des remboursements ou des prélèvements
 
 **Scénario stratégique :** S3 : Détournement de remboursements
 
@@ -79,7 +79,7 @@ R.07;Comptes et postes du service remboursements (interne),Hébergement cloud (p
 - Coordonnées bancaires ou prélèvements détournés [Gravité : Important] : Des coordonnées bancaires d'adhérents sont modifiées ou des prélèvements de cotisations sont détournés via un prestataire ou un compte compromis.
 
 **Origine du risque :** Autre
-**Objectif visé :** Tiers opportuniste : détourner des remboursements ou des prélèvements via des comptes compromis
+**Objectif visé :** Tiers opportuniste : détourner des remboursements ou des prélèvements
 
 **Scénario stratégique :** S3 : Détournement de remboursements
 

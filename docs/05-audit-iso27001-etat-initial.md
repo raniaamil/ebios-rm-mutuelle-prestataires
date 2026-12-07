@@ -2,7 +2,7 @@
 
 Version 1.0 · novembre 2026
 
-Cet audit initial évalue une sélection de 20 exigences de la norme ISO/IEC 27001:2022 sur 123, choisies pour le périmètre de l'étude (prestataires, incidents, sauvegardes, accès et protection des données).
+Le diagnostic initial porte sur 20 mesures de l'Annexe A de la norme ISO/IEC 27001:2022, choisies pour le périmètre de l'étude (prestataires, incidents, sauvegardes, accès et protection des données). L'outil compte 123 entrées évaluables dans son référentiel (30 clauses du SMSI et 93 mesures de l'Annexe A) ; 103 ne sont pas évaluées (les 30 clauses et 73 mesures de l'Annexe A).
 Le texte de la norme n'est pas reproduit : seuls les références, les intitulés, les résultats et les observations figurent ici.
 Les résultats sont le jugement de l'auteure, à partir des observations saisies dans l'outil.
 
@@ -17,7 +17,7 @@ Les résultats sont le jugement de l'auteure, à partir des observations saisies
 | Non évaluée | 103 |
 | Total | 123 |
 
-Progression de l'audit : 16 % (20 exigences sur 123 ont un avancement « terminé »).
+Progression de l'audit : l'outil affiche une progression de 16,26 % (20 entrées évaluées sur 123, clauses du SMSI comprises).
 
 ## Exigences évaluées (20)
 
